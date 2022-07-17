@@ -1,0 +1,2 @@
+Welcome to the Voice_Assitant wiki!
+![bitmoji](https://sdk.bitmoji.com/render/panel/5eb02229-a4cd-4e55-acc4-fa574e0d057e-d69a32a2-1f3c-498d-b4d0-0a4427b9653f-v1.png?transparent=1&palette=1&width=246)![bitmoji](https://sdk.bitmoji.com/render/panel/5eb02229-a4cd-4e55-acc4-fa574e0d057e-d69a32a2-1f3c-498d-b4d0-0a4427b9653f-v1.png?transparent=1&palette=1&width=246)
